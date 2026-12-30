@@ -1,0 +1,7 @@
+<svg class="cable" viewBox="0 0 520 230" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 171C60 170 103 130 154 94C241 32 236 8 210 13C151 24 97 158 194 176C271 191 358 83 430 101"/>
+  <g transform="translate(428 101) rotate(13)">
+    <path d="M0-9h19l10-6h36v30H29l-10-6H0ZM30-15v30M12-8V8"/>
+    <path d="M40-15v-7H27L11-17M47-5h18M47 5h18" stroke-width="3"/>
+  </g>
+</svg>

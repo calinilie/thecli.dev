@@ -1,0 +1,18 @@
+{
+  "name": "thecli-dev",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "test": "npm run build && node --test",
+    "preview": "python3 -m http.server 4177 --bind 127.0.0.1 --directory public"
+  },
+  "dependencies": {
+    "markdown-it": "15.3.0",
+    "sharp": "0.35.6",
+    "yaml": "2.9.1"
+  }
+}

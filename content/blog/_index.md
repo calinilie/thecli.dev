@@ -1,8 +1,5 @@
 ---
-title: "All posts"
-link: "posts"
-description: "list of all posts"
+title: Writing
+description: Essays by Calin Laurentiu Ilie on software engineering, Kubernetes and leading distributed teams.
 date: 2022-12-07
-draft: false
-type: blog
 ---

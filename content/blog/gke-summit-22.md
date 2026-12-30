@@ -1,9 +1,10 @@
 ---
-title: "Gke Summit 22"
+title: "GKE Summit 22"
 date: 2022-12-19T23:39:13+01:00
 tags: ["blog", "conference", "google cloud"]
-description: "An few personal key takeaways from Google Kubernetes Summit 2022"
+description: "Notes from the 2022 Google Kubernetes Engine Summit on stateful workloads, Windows containers and fleet management."
 image: /images/gke-summit-22.jpg
+imageAlt: Calin and two colleagues at Google during the GKE Summit
 socialShare: false
 ---
 

@@ -5,9 +5,10 @@ socialShare: false
 tags: ["K8s", "high availability", "distributed system"]
 description: "Attempting to deploy an Always On SQL Server Availability Group on Kubernetes"
 image: /images/sql-server-ag-on-k8s-part1-top.jpg
+imageAlt: A data centre imagined as a sailing ship
 ---
 
-When I was at the [GKE summit](/blog/gke-summit-22) back in December I talked to one of the PMs about running
+When I was at the [GKE summit](/blog/gke-summit-22/) back in December I talked to one of the PMs about running
 stateful workloads. While their take was that GKE is mature enough for anyone to run stateful workloads
 and they'd proudly mentioned that there are thousands of customers out there running MySQL or PostgreSQL
 on GKE, they were a bit unsure if there were many - or any - customers running a decently sized SQL Server
@@ -25,7 +26,7 @@ will one day offer support for K8s AGs out of the box as well. They did
 this capability with SQL Server 2019 preview.
 
 
-<img src="/images/sql-server-ag-on-k8s-part1-1.png" alt="figure 1. SQL Server AG on Linux" class="full-width"/>
+<img src="/images/sql-server-ag-on-k8s-part1-1.png" alt="figure 1. SQL Server AG on Linux" width="2230" height="908" loading="lazy" class="full-width"/>
 
 To being with, how does one setup SQL Server AG on Linux? _(This is visualized in the image above)_
 * each SQL Server node runs Pacemaker and the SQL Server resource agent
@@ -54,7 +55,7 @@ K8s service with the, now new, primary SQL replica
 In fact, this could be achieved without Pacemaker altogether. We'd need to deploy a service which monitors the health of
 the primary SQL replica, and when it detects and outage it instructs the SQL AG to trigger a failover. _(This is visualized in the image below)_
 
-<img src="/images/sql-server-ag-on-k8s-part1-2.png" alt="figure 2. SQL Server AG on K8s" class="half-width"/>
+<img src="/images/sql-server-ag-on-k8s-part1-2.png" alt="figure 2. SQL Server AG on K8s" width="1528" height="1792" loading="lazy" class="half-width"/>
 
 As with everything, it is easier said than done. Will get to do a POC for this, but that's for another time.
 
