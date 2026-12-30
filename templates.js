@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 
 export const base = 'https://thecli.dev'
@@ -6,6 +7,7 @@ const email = 'calinilielaur@gmail.com'
 const github = 'https://github.com/calinilie'
 const xProfile = 'https://x.com/calin_ilie'
 const linkedin = 'https://www.linkedin.com/in/calinlaurentiuilie/'
+const styleVersion = createHash('sha256').update(readFileSync('static/site.css')).digest('hex').slice(0, 12)
 const cable = readFileSync('cable.svg', 'utf8')
 const arrow = '<svg aria-hidden="true" class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 12h17M12 4l8 8-8 8"/></svg>'
 export const slug = s => s.toLowerCase().replace(/[^\p{L}\d -]/gu, '').trim().replace(/ +/g, '-')
@@ -43,7 +45,7 @@ function head(p) {
 <link rel="icon" href="/mark.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/plex-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/site.css?v=${styleVersion}">
 <meta property="og:url" content="${url}">
 <meta property="og:site_name" content="TheCLI.dev">
 <meta property="og:type" content="${p.article ? 'article' : 'website'}">
