@@ -10,7 +10,14 @@
   font-weight: 200 800;
   font-display: swap;
 }
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url(/fonts/plex-mono.woff2) format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
 :root {
+  --mono: "IBM Plex Mono", "Liberation Mono", monospace;
   --paper: #f8f8f5;
   --ink: #1d1e1b;
   --muted: #585954;
@@ -53,7 +60,7 @@ nav .arrow, .social .arrow, .mail .arrow { transform: rotate(-45deg); width: 17p
   padding: clamp(54px, 5.25vw, 82px) 0;
 }
 .eyebrow {
-  font: 500 .78rem/1.5 "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font: 500 .78rem/1.5 var(--mono);
   text-transform: uppercase;
   letter-spacing: .085em;
   color: var(--muted);
@@ -63,7 +70,14 @@ nav .arrow, .social .arrow, .mail .arrow { transform: rotate(-45deg); width: 17p
 h1, h2, h3, .post-title { font-weight: 540; text-wrap: balance }
 h1 { font-size: clamp(3rem, 7.84vw, 104px); letter-spacing: -.064em; line-height: .96; margin-left: -.052em }
 h1 span { color: var(--accent) }
-.intro h1 { margin-block: 27px 28px }
+.intro h1 {
+  font: 500 min(5.96vw, 79px)/1.04 var(--mono);
+  letter-spacing: -.08em;
+  word-spacing: -.15em;
+  margin-block: 27px 28px;
+}
+.intro h1 span { margin-left: -.1em }
+.byline a, .fine .signature { font: 500 .94em var(--mono); letter-spacing: -.04em }
 .intro p { font-size: clamp(1.13rem, 1.62vw, 1.38rem); line-height: 1.5; max-width: 22em; text-wrap: pretty; color: #40413c; letter-spacing: -.025em }
 .actions { margin-top: 37px; gap: clamp(20px, 2.7vw, 38px) }
 .actions a, .under { gap: 10px; font-size: .96rem; font-weight: 550; width: fit-content }
@@ -139,7 +153,7 @@ h2 { font-size: clamp(1.65rem, 2.45vw, 2.1rem); line-height: 1.12; letter-spacin
   nav a { min-height: 32px }
   .hero { display: flex; flex-direction: column; align-items: stretch; gap: 36px; padding: 42px 0 52px }
   h1 { font-size: min(14.55vw, 90px) }
-  .intro h1 { margin: 19px 0 21px -.05em }
+  .intro h1 { font-size: min(11.1vw, 79px); margin: 19px 0 21px -.05em }
   .intro p { font-size: 1.1rem; max-width: 29em }
   .actions { gap: 24px }
   .portrait { aspect-ratio: 1.19 }

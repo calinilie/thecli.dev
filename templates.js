@@ -41,6 +41,7 @@ function head(p) {
 <meta name="robots" content="${p.noindex ? 'noindex,follow' : 'max-image-preview:large'}">
 <link rel="canonical" href="${url}">
 <link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/plex-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
 <meta property="og:url" content="${url}">
@@ -82,7 +83,7 @@ export function page(p, body) {
         <a href="${xProfile}" aria-label="X (@calin_ilie)">X ${arrow}</a>
       </div>
     </div>
-    <div class="fine"><span>© ${name}. Views are my own.</span><a href="#top">Back to top ↑</a></div>
+    <div class="fine"><span>© <span class="signature">${name}</span>. Views are my own.</span><a href="#top">Back to top ↑</a></div>
   </footer>
 </body>
 </html>`
