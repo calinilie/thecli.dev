@@ -28,7 +28,7 @@ const person = {
   email,
   jobTitle: 'Leads product and platform engineering',
   worksFor: { '@type': 'Organization', name: 'Embankment' },
-  sameAs: [github, linkedin, xProfile],
+  sameAs: [github, linkedin, xProfile, 'https://eubooks.ai/author', 'https://nordicdeliverydesk.com/author/en/'],
   knowsAbout: [
     'Platform engineering',
     'Infrastructure',

@@ -52,6 +52,13 @@ test('profile and articles identify the same author', () => {
   assert.equal(person.name, 'Calin Ilie')
   assert.equal(person.alternateName, 'Calin Laurentiu Ilie')
   assert.equal(person.email, 'calin@thecli.dev')
+  assert.deepEqual(person.sameAs, [
+    'https://github.com/calinilie',
+    'https://www.linkedin.com/in/calinlaurentiuilie/',
+    'https://x.com/calin_ilie',
+    'https://eubooks.ai/author',
+    'https://nordicdeliverydesk.com/author/en/'
+  ])
   for (const file of pages.filter(f => /^(blog|work)\/[^/]+\/index\.html$/.test(f))) {
     const article = data(file)['@graph'].find(node => node['@type'] === 'Article')
     assert.equal(article.author['@id'], person['@id'])
