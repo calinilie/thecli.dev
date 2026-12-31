@@ -6,6 +6,7 @@ tags: ["K8s", "high availability", "distributed system"]
 description: "Attempting to deploy an Always On SQL Server Availability Group on Kubernetes"
 image: /images/sql-server-ag-on-k8s-part1-top.jpg
 imageAlt: A data centre imagined as a sailing ship
+modified: 2026-12-31
 ---
 
 When I was at the [GKE summit](/blog/gke-summit-22/) back in December I talked to one of the PMs about running
@@ -28,7 +29,7 @@ this capability with SQL Server 2019 preview.
 
 <img src="/images/sql-server-ag-on-k8s-part1-1.png" alt="figure 1. SQL Server AG on Linux" width="2230" height="908" loading="lazy" class="full-width"/>
 
-To being with, how does one setup SQL Server AG on Linux? _(This is visualized in the image above)_
+To begin with, how does one setup SQL Server AG on Linux? _(This is visualized in the image above)_
 * each SQL Server node runs Pacemaker and the SQL Server resource agent
 * Pacemaker runs health checks against the SQL database
 * Pacemaker manages the AG
