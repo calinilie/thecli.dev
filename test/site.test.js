@@ -80,6 +80,15 @@ test('original posts remain available', () => {
   assert.ok(read('blog/gke-summit-22/index.html').includes('Sunnyvale'))
   assert.ok(read('blog/gke-summit-22/index.html').includes('Of course'))
   assert.ok(read('blog/sql-server-ag-on-k8s-part1/index.html').includes('To begin with'))
+  assert.ok(read('index.html').includes('id="recent-posts"'))
+  for (const id of [
+    'how-do-you-forecast-demand-before-youve-tested-everything',
+    'who-would-make-time-for-the-work',
+    'what-moved-to-arm'
+  ]) assert.ok(read('work/uber/index.html').includes(`id="${id}"`), id)
+  for (const id of ['who-gets-the-call', 'who-owns-the-fix']) {
+    assert.ok(read('work/e-conomic/index.html').includes(`id="${id}"`), id)
+  }
 })
 
 test('the site links to X, publishes a feed, and shows the contact email in HTML', () => {

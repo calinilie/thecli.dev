@@ -53,7 +53,7 @@ export const faqs = [
   },
   {
     q: 'What is he working on now?',
-    a: 'He leads product and platform engineering at Embankment. On the side, he builds two small businesses, EU Books and Nordic Delivery Desk.'
+    a: 'He leads product and platform engineering at Embankment.'
   },
   {
     q: 'How do I contact him?',
@@ -303,7 +303,7 @@ export function home(p, projects) {
     <h2>About me</h2>
     <div class="bio">${p.content}<p><a class="under" href="/about/">More about me ${arrow}</a></p></div>
   </section>
-  <section class="band" id="archive">
+  <section class="band" id="recent-posts">
     <h2>Writing archive</h2>
     <div>
       <p class="archive-note">Notes from 2022 and 2023 on Kubernetes, SQL Server and leading a distributed team.</p>
