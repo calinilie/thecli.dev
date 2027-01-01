@@ -5,11 +5,12 @@ tags: ["blog", "conference", "google cloud"]
 description: "Notes from the 2022 Google Kubernetes Engine Summit on stateful workloads, Windows containers and fleet management."
 image: /images/gke-summit-22.jpg
 imageAlt: Calin and two colleagues at Google during the GKE Summit
+modified: 2026-12-31
 socialShare: false
 ---
 
 Together with the two great gentlemen and colleagues of mine I had the pleasure of visiting Google’s HQ 
-in SunnyVale, California. Google had arranged a 2 day session centered around Google Kubernetes Engine. 
+in Sunnyvale, California. Google had arranged a 2 day session centered around Google Kubernetes Engine. 
 We talked to senior PMs, directors of PM and principal engineers all working on GKE and adjacent 
 products. We gained insight into upcoming product releases as well as into how they see the evolution of GKE.
 
@@ -35,7 +36,7 @@ there is adoption! The licensing model might be a good motivator. One only has t
 per node. Systems which run many small Windows machines, can significantly reduce the license cost.
 
 ## Multi-cloud setup is not a thing
-“Ofcourse Google would say that!”. However, this was just an observation. Most customers who run multiple 
+“Of course Google would say that!”. However, this was just an observation. Most customers who run multiple 
 clouds are in a transitory phase. They are moving from one cloud to another. 
 
 ## Fleets

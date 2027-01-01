@@ -1,4 +1,5 @@
 ---
 title: Selected work
-description: Engineering decisions at Uber and Visma e-conomic, from planning Arm capacity to deciding who fixes a slow accounting system.
+description: Case studies from Uber and Visma e-conomic, with the problem, the decision and the measured result.
+modified: 2027-01-01
 ---

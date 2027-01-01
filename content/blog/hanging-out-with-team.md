@@ -6,6 +6,7 @@ tags: ["management", "team building", "leadership"]
 description: "Why I took a distributed site reliability engineering team to northern Italy for three days with one item on the agenda."
 image: /images/hanging-out-with-team.jpg
 imageAlt: The site reliability engineering team together in northern Italy
+modified: 2026-12-30T20:37:59+00:00
 ---
 
 In early November 2022, I asked one of my awesome teams to take 3 days out of their week, so we could travel and spend time together. And so we did! We ended up in northern Italy where we had a lovely time together and we barely had to opened our laptops. 
