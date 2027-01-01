@@ -91,12 +91,12 @@ test('original posts remain available', () => {
   }
 })
 
-test('the site links to X, publishes a feed, and shows the contact email in HTML', () => {
-  assert.ok(files.includes('feed.xml'))
+test('the site links to X, publishes no RSS feed, and shows the contact email in HTML', () => {
+  assert.ok(!files.includes('feed.xml'))
   assert.ok(files.includes('favicon.ico'))
-  assert.ok(read('feed.xml').includes('<rss'))
   for (const file of pages) {
     const html = read(file)
+    assert.doesNotMatch(html, /application\/rss\+xml|href="[^"]*feed\.xml"/)
     if (html.includes('<footer')) {
       assert.match(html, /href="https:\/\/x\.com\/calin_ilie"/)
       assert.match(html, /calin@thecli\.dev/)

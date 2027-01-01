@@ -3,7 +3,7 @@ import { dirname } from 'node:path'
 import MarkdownIt from 'markdown-it'
 import { parse } from 'yaml'
 import sharp from 'sharp'
-import { base, esc, slug, page, home, listing, article, about, links, postList, cases, name } from './templates.js'
+import { base, esc, slug, page, home, listing, article, about, links, postList, cases } from './templates.js'
 
 const md = new MarkdownIt({ html: true })
 md.renderer.rules.heading_open = (tokens, i, options, env) => {
@@ -38,10 +38,6 @@ function write(path, data) {
   const file = 'public' + path
   mkdirSync(dirname(file), { recursive: true })
   writeFileSync(file, data)
-}
-
-function rfc822(value) {
-  return new Date(value).toUTCString()
 }
 
 function isoDay(value) {
@@ -153,21 +149,5 @@ write('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(url => `  <url><loc>${esc(url.loc)}</loc><lastmod>${esc(url.lastmod)}</lastmod></url>`).join('\n')}
 </urlset>`)
-write('/feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-  <channel>
-    <title>Writing by ${esc(name)}</title>
-    <link>${base}/blog/</link>
-    <description>${esc(blog.description)}</description>
-    <language>en</language>
-    ${posts.map(p => `<item>
-      <title>${esc(p.title)}</title>
-      <link>${base + p.path}</link>
-      <guid>${base + p.path}</guid>
-      <pubDate>${rfc822(p.date)}</pubDate>
-      <description>${esc(p.description)}</description>
-    </item>`).join('\n    ')}
-  </channel>
-</rss>`)
 write('/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`)
 console.log(`Built ${urls.length} indexable pages in public/`)

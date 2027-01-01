@@ -23,7 +23,7 @@ My first customers were my neighbours. I was a teenager in Romania when I ran Et
 
 I start with the problem the business feels, then make ownership and the next decision explicit. Reliability comes before extra features when the two compete. I prefer evidence from the running system over opinion.
 
-AI agents write software with me. Sometimes we work through the design together. I remain accountable for the outcome: I describe what has to be true of the system and which boundaries the agents cannot cross.
+AI agents write the software and now do most of the design, coordinating their own work. I set the goals and constraints, and I stay accountable for the outcome.
 
 ## Profiles
 

@@ -189,7 +189,6 @@ ${canonical}
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/images/favicon.png">
-<link rel="alternate" type="application/rss+xml" title="Writing by ${name}" href="/feed.xml">
 <link rel="preload" href="/fonts/plex-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css?v=${styleVersion}">

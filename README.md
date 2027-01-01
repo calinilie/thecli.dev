@@ -35,4 +35,4 @@ The live site is served through Cloudflare. This repository has no GitHub Action
 
 The archive keeps the original post, topic, category and image paths. The old page-one URLs redirect to their section.
 The old second and third topic pages redirect to `/tags/`, which now lists all topics.
-The build generates `/index.json` and `/feed.xml` from published Markdown. Search indexes can skip duplicate topic listings.
+The build generates `/index.json` from published Markdown. Search indexes can skip duplicate topic listings.
